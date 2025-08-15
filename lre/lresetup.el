@@ -622,6 +622,8 @@ number: each N line"
 ;;; /// Different versions... ///
 ;;;
 
+(defvar speedbar-ignored-path-expressions '())
+
 (or (fboundp 'set-frame-font)
     (defalias 'set-frame-font 'set-default-font))
 
