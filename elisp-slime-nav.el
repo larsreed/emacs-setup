@@ -1,3 +1,4 @@
+;;;  -*- lexical-binding: t -*-
 ;;; elisp-slime-nav.el --- Make M-. and M-, work in elisp like they do in slime
 ;;
 ;; Author: Steve Purcell <steve@sanityinc.com>

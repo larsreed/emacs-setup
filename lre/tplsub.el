@@ -423,9 +423,12 @@ templates.  Can be used by your own template-handling functions.")
    (file-name-sans-extension
     (buffer-file-name))))
 
-(when (>= emacs-major-version 27)
+(when (and (>= emacs-major-version 27)
+           (<= emacs-major-version 30))
   (defalias 'incf 'cl-incf)
-  (defalias 'decf 'cl-decf)
+  (defalias 'decf 'cl-decf))
+
+(when (>= emacs-major-version 27)
   (defalias 'copy-list 'cl-copylist)
   (defalias 'pushnew 'cl-pushnew))
 

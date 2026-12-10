@@ -1,3 +1,5 @@
+;;;  -*- lexical-binding: t -*-
+
 (setq inhibit-startup-echo-area-message (user-login-name))
 (or lre-emacs-dir (error "lre-emacs-dir"))
 

@@ -1,3 +1,4 @@
+;;;  -*- lexical-binding: t -*-
 ;;; tabbar.el --- Display a tab bar in the header line
 
 ;; Copyright (C) 2003 David Ponce

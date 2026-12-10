@@ -1,3 +1,4 @@
+;;;  -*- lexical-binding: t -*-
 ;;; swbuff.el --- Quick switch between Emacs buffers.
 
 ;; Copyright (C) 1998, 2000, 2001, 2003 by David Ponce

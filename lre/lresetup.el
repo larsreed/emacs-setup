@@ -2136,6 +2136,7 @@ and can edit it until it has been confirmed."
   (save-mark-and-excursion
     (set-buffer (get-buffer-create "*saveregs*"))
     (erase-buffer)
+    (insert ";;;  -*- lexical-binding: t -*-\n")
     (insert (lre--outvar 'register-alist))
     (if (file-exists-p lre-regsave-file)
         (delete-file lre-regsave-file))

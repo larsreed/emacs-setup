@@ -1,3 +1,4 @@
+;;;  -*- lexical-binding: t -*-
 ;;; region-bindings-mode --- Enable custom bindings when mark is active.
 
 ;; Copyright (C) 2012 Fabián E. Gallina
